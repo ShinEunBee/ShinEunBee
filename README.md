@@ -1,11 +1,11 @@
 
 <div>
   
-  # 👋 I'm GGang.
+  # 👋
   <div>
     
     🚀 Front-End
-    🌱 Enjoys thoughtful problem solving
+    🌱 dev.eunbee@gmail.com
     
   </div>
   
