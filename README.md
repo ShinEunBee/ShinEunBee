@@ -4,7 +4,8 @@
   # 👋
   <div>
     
-    🚀 Front-End
+    🚀 Front-End JS/TS/React
+    🔨 Back-End PHP/Laravel
     🌱 dev.eunbee@gmail.com
     
   </div>
