@@ -13,10 +13,9 @@
 
   # 📝 Writting
   <div>
+    <a href="https://velog.io/@park-hama/posts">
       <img src="https://velog-readme-stats.vercel.app/api?name=park-hama" width=40% />
-  </div>
-  <div>
-      👉🏻 <a href="https://velog.io/@park-hama/posts">velog</a>
+    </a>
   </div>
 </div>
 
